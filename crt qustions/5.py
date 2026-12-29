@@ -1,6 +1,2 @@
-def f(i, values = []):
-    values.append(i)
-    print (values)
-f(1)
-f(2)
-f(3)
+""" wap to accept any one character and check that entered character is upper case, lower case, digit, special symbol and and according to that display proper message"""
+

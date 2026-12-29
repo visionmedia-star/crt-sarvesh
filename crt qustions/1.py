@@ -1,3 +1,8 @@
-a=[1,2,3,4,5,6,7,8,9]
-a[::2]=10,20,30,40,50
-print(a)
+class new:
+    x=10
+    def display(self):
+        print("hello python")
+
+obj=new()
+obj.display()
+print(obj.x)
