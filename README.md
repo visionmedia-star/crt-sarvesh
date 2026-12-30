@@ -20,6 +20,7 @@ crt-sarvesh/
 │   ├── string-methods.py
 │   ├── string-strip.py
 │   ├── tuple-keys-in-dictionary.py
+│   ├── comprehensions-and-string-replace.py
 │   └── typecasting.py
 ├── oop/
 │   ├── class-and-object.py
@@ -32,19 +33,23 @@ crt-sarvesh/
 │   ├── consecutive-ones.py
 │   ├── intersection-of-three-lists.py
 │   ├── list-slicing.py
+│   ├── find-duplicates.py
 │   ├── move-zeros-to-end.py
 │   ├── pattern_for_array.py
 │   ├── product-except-self.py
 │   ├── question.py
 │   ├── rotate-array.py
-│   └── shift-list-left.py
+│   ├── shift-list-left.py
+│   └── total-distance.py
 ├── inheritance/
 │   └── topics.py
 └── practice-questions/
     ├── character-type-check.py
+    ├── leap-year.py
     ├── currency-change-calculation.py
     ├── marks-and-percentage.py
     ├── multiplication-tables.py
+    ├── simple-interest.py
     └── weekend-or-working-day.py
 ```
 
