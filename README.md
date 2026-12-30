@@ -33,9 +33,13 @@ crt-sarvesh/
 │   ├── intersection-of-three-lists.py
 │   ├── list-slicing.py
 │   ├── move-zeros-to-end.py
+│   ├── pattern_for_array.py
 │   ├── product-except-self.py
+│   ├── question.py
 │   ├── rotate-array.py
 │   └── shift-list-left.py
+├── inheritance/
+│   └── topics.py
 └── practice-questions/
     ├── character-type-check.py
     ├── currency-change-calculation.py
@@ -47,7 +51,7 @@ crt-sarvesh/
 ## Topics covered
 
 - **Python basics** — operators (BODMAS), data types, type casting, strings, dictionaries, `id()`, and functions with positional, keyword, default, and variable-length arguments
-- **Object-oriented programming (OOP)** — classes, objects, class and instance variables, and constructors
+- **Object-oriented programming (OOP)** — classes, objects, class and instance variables, constructors, and inheritance
 - **Arrays / lists** — slicing, shifting, rotation, moving zeros to the end, consecutive ones, common elements, intersection, and product of all elements except itself
 - **Practice questions** — multiplication tables, marks and percentage, currency change calculation, character type checking, and weekend/working-day logic
 
@@ -71,3 +75,5 @@ Some scripts ask for input in the terminal — type your answer and press Enter.
 ## About
 
 Created by Sarvesh Warghane while learning Python and preparing for coding internships.
+
+Last updated: 30 December 2026
